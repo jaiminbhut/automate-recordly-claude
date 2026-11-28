@@ -1,0 +1,12 @@
+{
+	"name": "automate-recordly-claude",
+	"description": "Claude skills for Recordly: describe a demo video and Claude writes the auto-video script Recordly records it from.",
+	"owner": { "name": "Jaimin Bhut" },
+	"plugins": [
+		{
+			"name": "recordly",
+			"source": "./plugins/recordly",
+			"description": "Write, fix, and validate Recordly auto-video scripts"
+		}
+	]
+}

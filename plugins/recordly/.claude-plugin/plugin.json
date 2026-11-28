@@ -1,0 +1,9 @@
+{
+	"name": "recordly",
+	"version": "0.1.0",
+	"description": "Write, fix, and validate Recordly auto-video scripts. Describe a demo and Claude writes the script; Recordly records it and exports an MP4.",
+	"author": { "name": "Jaimin Bhut" },
+	"repository": "https://github.com/jaiminbhut/automate-recordly-claude",
+	"license": "AGPL-3.0-only",
+	"keywords": ["recordly", "demo-video", "screen-recording", "automation", "macos"]
+}
